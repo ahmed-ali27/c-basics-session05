@@ -1,0 +1,16 @@
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\bin\Debug\net10.0\TaskSeession05.exe
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\bin\Debug\net10.0\TaskSeession05.deps.json
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\bin\Debug\net10.0\TaskSeession05.runtimeconfig.json
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\bin\Debug\net10.0\TaskSeession05.runtimeconfig.dev.json
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\bin\Debug\net10.0\TaskSeession05.dll
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\bin\Debug\net10.0\TaskSeession05.pdb
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\TaskSeession05.GeneratedMSBuildEditorConfig.editorconfig
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\TaskSeession05.AssemblyInfoInputs.cache
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\TaskSeession05.AssemblyInfo.cs
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\TaskSeession05.csproj.CoreCompileInputs.cache
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\TaskSeession05.dll
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\refint\TaskSeession05.dll
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\TaskSeession05.pdb
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\TaskSeession05.genruntimeconfig.cache
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\ref\TaskSeession05.dll
+F:\cSharp\Projects\TaskSeession05Csharp\TaskSeession05\obj\Debug\net10.0\TaskSees.28C3386D.Up2Date
